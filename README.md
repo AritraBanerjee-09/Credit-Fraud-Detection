@@ -115,13 +115,11 @@ jupyter notebook Credit_Fraud_Detection.ipynb
 
 ---
 
-## 👤 Author
+## 🙋 Author
 
-**Aritra Banerjee**  
-[GitHub](https://github.com/AritraBanerjee-09) | [LinkedIn](https://linkedin.com/in/aritra-banerjee-/)
+**Aritra Banerjee**
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aritra-banerjee-/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AritraBanerjee-09)
 
-## 📄 License
 
-This project is licensed under the MIT License.
